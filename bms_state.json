@@ -1,12 +1,37 @@
 {
-  "shows": {},
+  "shows": {
+    "DMAC|967|20261221|QUARTZ": {
+      "venue": "Devi Cineplex: Anna Salai, Chennai",
+      "time": "01:20 PM",
+      "date": "20261221",
+      "cat": "QUARTZ",
+      "price": "211.00",
+      "status": "3"
+    },
+    "DMAC|969|20261221|QUARTZ": {
+      "venue": "Devi Cineplex: Anna Salai, Chennai",
+      "time": "08:10 PM",
+      "date": "20261221",
+      "cat": "QUARTZ",
+      "price": "211.00",
+      "status": "3"
+    },
+    "DMAC|970|20261221|QUARTZ": {
+      "venue": "Devi Cineplex: Anna Salai, Chennai",
+      "time": "11:35 PM",
+      "date": "20261221",
+      "cat": "QUARTZ",
+      "price": "211.00",
+      "status": "3"
+    }
+  },
   "dates": {
-    "20261217": "BOOKABLE",
+    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
-    "20261221": "NOT_OPEN",
-    "20261222": "NOT_OPEN",
-    "20261223": "NOT_OPEN"
+    "20261221": "BOOKABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "AVAILABLE"
   }
 }
