@@ -16,6 +16,70 @@
       "price": "211.44",
       "status": "3"
     },
+    "PVHR|47945|20261222|PRIME": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "11:45 AM",
+      "date": "20261222",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHR|47945|20261222|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "11:45 AM",
+      "date": "20261222",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHR|48041|20261222|PRIME": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "04:10 PM",
+      "date": "20261222",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHR|48041|20261222|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "04:10 PM",
+      "date": "20261222",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHR|47947|20261222|PRIME": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "06:35 PM",
+      "date": "20261222",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHR|47947|20261222|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "06:35 PM",
+      "date": "20261222",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHR|48043|20261222|PRIME": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "10:40 PM",
+      "date": "20261222",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHR|48043|20261222|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "10:40 PM",
+      "date": "20261222",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
     "DMAC|977|20261222|QUARTZ": {
       "venue": "Devi Cineplex: Anna Salai, Chennai",
       "time": "01:20 PM",
@@ -42,7 +106,6 @@
     }
   },
   "dates": {
-    "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
