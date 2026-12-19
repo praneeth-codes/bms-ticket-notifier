@@ -1,117 +1,405 @@
 {
   "shows": {
-    "TVHP|27553|20261222|ELITE": {
+    "TVHP|27534|20261221|ELITE": {
       "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos",
-      "time": "04:10 PM",
-      "date": "20261222",
+      "time": "12:30 PM",
+      "date": "20261221",
       "cat": "ELITE",
       "price": "211.44",
       "status": "3"
     },
-    "TVHP|27554|20261222|ELITE": {
+    "TVHP|27536|20261221|ELITE": {
       "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos",
       "time": "07:35 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "ELITE",
       "price": "211.44",
       "status": "3"
     },
-    "PVHR|47945|20261222|PRIME": {
+    "PCAN|50183|20261221|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:35 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PCAN|50183|20261221|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:35 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "MAYJ|244625|20261221|FIRST CLASS": {
+      "venue": "MAYAJAAL Multiplex: ECR, Chennai",
+      "time": "11:30 AM",
+      "date": "20261221",
+      "cat": "FIRST CLASS",
+      "price": "211.00",
+      "status": "3"
+    },
+    "MAYJ|244626|20261221|FIRST CLASS": {
+      "venue": "MAYAJAAL Multiplex: ECR, Chennai",
+      "time": "02:50 PM",
+      "date": "20261221",
+      "cat": "FIRST CLASS",
+      "price": "211.00",
+      "status": "3"
+    },
+    "MAYJ|244627|20261221|FIRST CLASS": {
+      "venue": "MAYAJAAL Multiplex: ECR, Chennai",
+      "time": "06:10 PM",
+      "date": "20261221",
+      "cat": "FIRST CLASS",
+      "price": "211.00",
+      "status": "3"
+    },
+    "MAYJ|244628|20261221|FIRST CLASS": {
+      "venue": "MAYAJAAL Multiplex: ECR, Chennai",
+      "time": "10:00 PM",
+      "date": "20261221",
+      "cat": "FIRST CLASS",
+      "price": "211.00",
+      "status": "3"
+    },
+    "INTO|94615|20261221|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "07:30 PM",
+      "date": "20261221",
+      "cat": "CLUB",
+      "price": "210.98",
+      "status": "3"
+    },
+    "INTO|94615|20261221|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "07:30 PM",
+      "date": "20261221",
+      "cat": "EXECUTIVE",
+      "price": "61.74",
+      "status": "3"
+    },
+    "INTO|94616|20261221|CLUB": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "11:10 PM",
+      "date": "20261221",
+      "cat": "CLUB",
+      "price": "210.98",
+      "status": "3"
+    },
+    "INTO|94616|20261221|EXECUTIVE": {
+      "venue": "INOX: The Marina Mall, OMR",
+      "time": "11:10 PM",
+      "date": "20261221",
+      "cat": "EXECUTIVE",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHC|35524|20261221|PRIME": {
+      "venue": "PVR: Ampa Mall, Nelson Manickam Road",
+      "time": "11:20 AM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHC|35524|20261221|CLASSIC": {
+      "venue": "PVR: Ampa Mall, Nelson Manickam Road",
+      "time": "11:20 AM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHC|35551|20261221|PRIME": {
+      "venue": "PVR: Ampa Mall, Nelson Manickam Road",
+      "time": "12:55 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHC|35551|20261221|CLASSIC": {
+      "venue": "PVR: Ampa Mall, Nelson Manickam Road",
+      "time": "12:55 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHC|35525|20261221|PRIME": {
+      "venue": "PVR: Ampa Mall, Nelson Manickam Road",
+      "time": "02:45 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHC|35525|20261221|CLASSIC": {
+      "venue": "PVR: Ampa Mall, Nelson Manickam Road",
+      "time": "02:45 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVES|37905|20261221|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "12:50 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVES|37905|20261221|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "12:50 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVES|37869|20261221|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "03:10 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "2"
+    },
+    "PVES|37869|20261221|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "03:10 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVES|37907|20261221|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "07:10 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVES|37907|20261221|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "07:10 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVES|37871|20261221|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "09:50 PM",
+      "date": "20261221",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVES|37871|20261221|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "09:50 PM",
+      "date": "20261221",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHR|47941|20261221|PRIME": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "11:45 AM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "PRIME",
       "price": "210.98",
       "status": "3"
     },
-    "PVHR|47945|20261222|CLASSIC": {
+    "PVHR|47941|20261221|CLASSIC": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "11:45 AM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "CLASSIC",
       "price": "61.74",
-      "status": "3"
+      "status": "0"
     },
-    "PVHR|48041|20261222|PRIME": {
+    "PVHR|48037|20261221|PRIME": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "04:10 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "PRIME",
       "price": "210.98",
       "status": "3"
     },
-    "PVHR|48041|20261222|CLASSIC": {
+    "PVHR|48037|20261221|CLASSIC": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "04:10 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "CLASSIC",
       "price": "61.74",
-      "status": "3"
+      "status": "0"
     },
-    "PVHR|47947|20261222|PRIME": {
+    "PVHR|47943|20261221|PRIME": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "06:35 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "PRIME",
       "price": "210.98",
       "status": "3"
     },
-    "PVHR|47947|20261222|CLASSIC": {
+    "PVHR|47943|20261221|CLASSIC": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "06:35 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "CLASSIC",
       "price": "61.74",
-      "status": "3"
+      "status": "0"
     },
-    "PVHR|48043|20261222|PRIME": {
+    "PVHR|48039|20261221|PRIME": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "10:40 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "PRIME",
       "price": "210.98",
       "status": "3"
     },
-    "PVHR|48043|20261222|CLASSIC": {
+    "PVHR|48039|20261221|CLASSIC": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
       "time": "10:40 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "CLASSIC",
       "price": "61.74",
+      "status": "0"
+    },
+    "PGRA|25067|20261221|PRIME": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "04:30 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "210.98",
       "status": "3"
     },
-    "DMAC|977|20261222|QUARTZ": {
+    "PGRA|25067|20261221|CLASSIC": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "04:30 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "0"
+    },
+    "PGRA|25068|20261221|PRIME": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "11:30 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PGRA|25068|20261221|CLASSIC": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "11:30 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "0"
+    },
+    "DMAC|967|20261221|QUARTZ": {
       "venue": "Devi Cineplex: Anna Salai, Chennai",
       "time": "01:20 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "QUARTZ",
       "price": "211.00",
       "status": "3"
     },
-    "DMAC|979|20261222|QUARTZ": {
+    "DMAC|969|20261221|QUARTZ": {
       "venue": "Devi Cineplex: Anna Salai, Chennai",
       "time": "08:10 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "QUARTZ",
       "price": "211.00",
       "status": "3"
     },
-    "DMAC|980|20261222|QUARTZ": {
+    "DMAC|970|20261221|QUARTZ": {
       "venue": "Devi Cineplex: Anna Salai, Chennai",
       "time": "11:35 PM",
-      "date": "20261222",
+      "date": "20261221",
       "cat": "QUARTZ",
       "price": "211.00",
+      "status": "3"
+    },
+    "PXBV|71|20261221|PRIME ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "12:15 PM",
+      "date": "20261221",
+      "cat": "PRIME ROWS",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PXBV|71|20261221|CLASSIC ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "12:15 PM",
+      "date": "20261221",
+      "cat": "CLASSIC ROWS",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PXBV|72|20261221|PRIME ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "03:40 PM",
+      "date": "20261221",
+      "cat": "PRIME ROWS",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PXBV|72|20261221|CLASSIC ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "03:40 PM",
+      "date": "20261221",
+      "cat": "CLASSIC ROWS",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PXBV|73|20261221|PRIME ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "07:05 PM",
+      "date": "20261221",
+      "cat": "PRIME ROWS",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PXBV|73|20261221|CLASSIC ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "07:05 PM",
+      "date": "20261221",
+      "cat": "CLASSIC ROWS",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PXBV|74|20261221|PRIME ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "cat": "PRIME ROWS",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PXBV|74|20261221|CLASSIC ROWS": {
+      "venue": "PVR: XB Mall, Velachery",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "cat": "CLASSIC ROWS",
+      "price": "61.74",
       "status": "3"
     }
   },
   "dates": {
-    "20261218": "AVAILABLE",
-    "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
-    "20261221": "AVAILABLE",
-    "20261222": "BOOKABLE",
+    "20261221": "BOOKABLE",
+    "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
-    "20261224": "AVAILABLE"
+    "20261224": "NOT_OPEN",
+    "20261225": "NOT_OPEN",
+    "20261226": "NOT_OPEN"
   }
 }
